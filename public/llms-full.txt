@@ -1,0 +1,27 @@
+# Shopify, WooCommerce & ATS Endpoint Inspector — Full Reference (`llms-full.txt`)
+
+Canonical URL: https://giangj.github.io/shopify-ats-endpoint-web/
+Source Repository: https://github.com/giangj/shopify-ats-endpoint-web
+License: MIT | 100% client-side, zero uploads, zero tracking cookies.
+
+## 1. E-Commerce Public JSON Endpoints
+- Shopify Products: `https://{domain}/products.json?limit=250&page=1` (`{ products: [...] }`)
+- Shopify Collections: `https://{domain}/collections.json?limit=250`
+- Shopify Sitemap: `https://{domain}/sitemap_products_1.xml`
+- WooCommerce Store API: `https://{domain}/wp-json/wc/store/v1/products?per_page=100` (array with minor-unit prices)
+- WooCommerce WP REST: `https://{domain}/wp-json/wp/v2/product?per_page=100`
+
+## 2. Public ATS Job Board APIs
+- Greenhouse: `https://boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true` (`{ jobs: [...] }`)
+- Lever: `https://api.lever.co/v0/postings/{slug}?mode=json` (top-level JSON array `[...]`)
+- Ashby: `https://api.ashbyhq.com/posting-api/job-board/{slug}` (`{ jobs: [...] }`)
+
+## 3. Bulk Automated Scraping (Apify MCP Actors)
+- [Shopify & WooCommerce Product Scraper](https://apify.com/maroon_jumpstart/apify-shopify-woo-scraper?fpr=x69q1l): from `$1 / 1,000 products` and `$0.01` catalog summary.
+- [ATS Jobs Scraper (Greenhouse/Lever/Ashby)](https://apify.com/maroon_jumpstart/apify-ats-jobs-scraper?fpr=x69q1l): from `$2 / 1,000 jobs` and `$0.005 / board`.
+- [Apify Cloud & MCP Platform](https://apify.com?fpr=x69q1l): Free `$5/mo` platform credit.
+
+## 4. Hub & Spoke Suite
+- [AI Stack Cost & Automation ROI Calculator](https://giangj.github.io/ai-stack-calc-web/)
+- [llms.txt Generator & robots.txt AI Crawler Auditor](https://giangj.github.io/llms-robots-audit-web/)
+- [B2B Domain Cleaner & Live MX/SPF/DMARC Inspector](https://giangj.github.io/b2b-domain-dns-web/)

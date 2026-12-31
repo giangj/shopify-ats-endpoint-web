@@ -8,9 +8,20 @@
       name="description"
       content="Free client-side tool to build public Shopify products.json, WooCommerce Store API, Greenhouse, Lever, and Ashby job board endpoints, inspect JSON payloads, and export CSV."
     />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="author" content="Giang Le (giangj)" />
+    <meta name="theme-color" content="#0f766e" />
     <link rel="canonical" href="https://giangj.github.io/shopify-ats-endpoint-web/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="alternate" type="text/plain" href="llms.txt" title="LLMs Guide" />
+    <link rel="alternate" type="text/plain" href="llms-full.txt" title="LLMs Full Reference" />
+    <meta property="og:site_name" content="AI Stack Dev Suite" />
     <meta property="og:title" content="Shopify, WooCommerce & ATS Endpoint Inspector" />
     <meta property="og:url" content="https://giangj.github.io/shopify-ats-endpoint-web/" />
+    <meta property="og:image" content="https://giangj.github.io/shopify-ats-endpoint-web/og-card.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Shopify, WooCommerce and ATS Endpoint Inspector preview card" />
     <meta
       property="og:description"
       content="Generate public e-commerce and ATS job board JSON endpoints, preview normalized tables, and export clean CSV locally."
@@ -18,6 +29,7 @@
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Shopify, WooCommerce & ATS Endpoint Inspector" />
+    <meta name="twitter:image" content="https://giangj.github.io/shopify-ats-endpoint-web/og-card.png" />
     <meta
       name="twitter:description"
       content="Inspect Shopify/WooCommerce product feeds and Greenhouse/Lever/Ashby public job APIs with instant CSV export."
@@ -27,10 +39,34 @@
         "@context": "https://schema.org",
         "@type": "WebApplication",
         "name": "Shopify, WooCommerce & ATS Endpoint Inspector",
+        "url": "https://giangj.github.io/shopify-ats-endpoint-web/",
+        "image": "https://giangj.github.io/shopify-ats-endpoint-web/og-card.png",
         "applicationCategory": "DeveloperApplication",
         "operatingSystem": "Web Browser",
+        "browserRequirements": "Requires JavaScript. Modern HTML5 browser.",
+        "publisher": { "@type": "Person", "name": "Giang Le", "url": "https://github.com/giangj" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
         "description": "Free browser-based endpoint builder, JSON normalizer, and CSV exporter for Shopify, WooCommerce, Greenhouse, Lever, and Ashby public feeds."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "AI Stack Dev Suite",
+            "item": "https://giangj.github.io/ai-stack-calc-web/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Shopify, Woo & ATS Endpoint Inspector",
+            "item": "https://giangj.github.io/shopify-ats-endpoint-web/"
+          }
+        ]
       }
     </script>
     <script type="application/ld+json">
@@ -71,7 +107,19 @@
     <noscript>
       <main>
         <h1>Shopify, WooCommerce &amp; ATS Endpoint Inspector</h1>
-        <p>Build public Shopify products.json, WooCommerce Store API, Greenhouse, Lever, and Ashby job board endpoints, normalize JSON responses, and export CSV directly in your browser.</p>
+        <p>Free browser-based endpoint builder, JSON normalizer, and RFC-4180 CSV exporter for Shopify products.json, WooCommerce Store API, Greenhouse, Lever (top-level JSON array), and Ashby public job board feeds.</p>
+        <h2>Bulk Extraction on Apify</h2>
+        <ul>
+          <li><a href="https://apify.com/maroon_jumpstart/apify-shopify-woo-scraper?fpr=x69q1l">Shopify &amp; WooCommerce Product Scraper (from $1 / 1,000 products)</a></li>
+          <li><a href="https://apify.com/maroon_jumpstart/apify-ats-jobs-scraper?fpr=x69q1l">Greenhouse, Lever &amp; Ashby ATS Jobs Scraper (from $2 / 1,000 jobs)</a></li>
+        </ul>
+        <nav>
+          <ul>
+            <li><a href="https://giangj.github.io/ai-stack-calc-web/">AI Stack Cost &amp; Automation ROI Calculator (Hub)</a></li>
+            <li><a href="https://giangj.github.io/llms-robots-audit-web/">llms.txt Generator &amp; robots.txt AI Crawler Auditor</a></li>
+            <li><a href="https://giangj.github.io/b2b-domain-dns-web/">B2B Domain Cleaner &amp; Live MX/SPF/DMARC Inspector</a></li>
+          </ul>
+        </nav>
       </main>
     </noscript>
     <script type="module" src="/src/main.tsx"></script>
