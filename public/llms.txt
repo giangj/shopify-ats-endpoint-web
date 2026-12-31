@@ -1,0 +1,20 @@
+# Shopify, WooCommerce & ATS Endpoint Inspector
+
+> Free, 100% client-side developer tool to build public Shopify/WooCommerce product feed URLs and Greenhouse/Lever/Ashby ATS job board API endpoints, parse JSON payloads into normalized tables, and export clean CSV.
+
+## Modules
+- [Shopify & WooCommerce Feed Inspector](https://giangj.github.io/shopify-ats-endpoint-web/): Generate `/products.json`, `/collections.json`, `/sitemap_products_1.xml`, and `/wp-json/wc/store/v1/products` URLs; parse prices, discounts, SKU, and stock status.
+- [ATS Jobs Endpoint Builder](https://giangj.github.io/shopify-ats-endpoint-web/): Generate Greenhouse, Lever, and Ashby public JSON API URLs; normalize jobs with department, location, and remote flags.
+
+## Companion Apify MCP Actors (Zero-Charge-on-Error)
+- [Shopify & WooCommerce Product, Pricing & Inventory Scraper (MCP)](https://apify.com/maroon_jumpstart/apify-shopify-woo-scraper?fpr=x69q1l): From $1 / 1,000 products and $0.01 catalog pricing summaries via lightweight HTTP JSON APIs.
+- [Greenhouse, Lever & Ashby ATS Job Board Scraper (MCP)](https://apify.com/maroon_jumpstart/apify-ats-jobs-scraper?fpr=x69q1l): Normalized open roles, remote flags, departments, and salary ranges from $2 / 1,000 jobs.
+- [Apify Cloud & MCP Platform](https://apify.com?fpr=x69q1l): Free $5/mo platform credit for scheduled runs and MCP integrations.
+
+## Companion Free Developer Micro-Tools Suite
+- [AI Stack Cost & Automation ROI Calculator (Hub)](https://giangj.github.io/ai-stack-calc-web/)
+- [llms.txt Generator & robots.txt AI Crawler Auditor](https://giangj.github.io/llms-robots-audit-web/)
+- [B2B Domain Cleaner & Live MX/SPF/DMARC Inspector](https://giangj.github.io/b2b-domain-dns-web/)
+
+## Source
+- [shopify-ats-endpoint-web GitHub Repository](https://github.com/giangj/shopify-ats-endpoint-web)

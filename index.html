@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shopify, WooCommerce &amp; ATS JSON Feed Inspector — Free CSV Exporter</title>
+    <meta
+      name="description"
+      content="Free client-side tool to build public Shopify products.json, WooCommerce Store API, Greenhouse, Lever, and Ashby job board endpoints, inspect JSON payloads, and export CSV."
+    />
+    <link rel="canonical" href="https://giangj.github.io/shopify-ats-endpoint-web/" />
+    <meta property="og:title" content="Shopify, WooCommerce & ATS Endpoint Inspector" />
+    <meta property="og:url" content="https://giangj.github.io/shopify-ats-endpoint-web/" />
+    <meta
+      property="og:description"
+      content="Generate public e-commerce and ATS job board JSON endpoints, preview normalized tables, and export clean CSV locally."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Shopify, WooCommerce & ATS Endpoint Inspector" />
+    <meta
+      name="twitter:description"
+      content="Inspect Shopify/WooCommerce product feeds and Greenhouse/Lever/Ashby public job APIs with instant CSV export."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Shopify, WooCommerce & ATS Endpoint Inspector",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web Browser",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "description": "Free browser-based endpoint builder, JSON normalizer, and CSV exporter for Shopify, WooCommerce, Greenhouse, Lever, and Ashby public feeds."
+      }
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do Shopify stores expose a public products.json feed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Many Shopify storefronts serve public catalog JSON at /products.json?limit=250&page=1 and collection metadata at /collections.json without requiring authentication."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What public APIs do Greenhouse, Lever, and Ashby use for job boards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Greenhouse uses boards-api.greenhouse.io/v1/boards/{slug}/jobs?content=true, Lever returns a top-level JSON array at api.lever.co/v0/postings/{slug}?mode=json, and Ashby serves api.ashbyhq.com/posting-api/job-board/{slug}."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I monitor 50+ stores or job boards automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use our companion Apify HTTP + MCP Actors (Shopify & WooCommerce Product Scraper from $1/1k products and ATS Jobs Scraper from $2/1k jobs) with zero-charge-on-error pay-per-event pricing."
+            }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>Shopify, WooCommerce &amp; ATS Endpoint Inspector</h1>
+        <p>Build public Shopify products.json, WooCommerce Store API, Greenhouse, Lever, and Ashby job board endpoints, normalize JSON responses, and export CSV directly in your browser.</p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
