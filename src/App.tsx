@@ -106,7 +106,11 @@ export function App() {
         {
             mcpServers: {
                 [tab === 'store' ? 'shopify-woo-scraper' : 'ats-jobs-scraper']: {
-                    url: 'https://<your-actor-standby-url>/mcp',
+                    type: 'streamable-http',
+                    url: `https://mcp.apify.com/?tools=maroon_jumpstart/${
+                        tab === 'store' ? 'apify-shopify-woo-scraper' : 'apify-ats-jobs-scraper'
+                    }`,
+                    headers: { Authorization: 'Bearer <APIFY_TOKEN>' },
                 },
             },
         },
